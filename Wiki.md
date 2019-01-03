@@ -1,5 +1,3 @@
-# Wiki
-
 ## Projects
 
 Following are the projects that have been developed:
